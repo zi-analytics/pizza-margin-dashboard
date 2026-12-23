@@ -31,7 +31,7 @@ How much of our sales do we keep after paying for ingredients and staff?
 
 **Pricing by size**
 - Large pizzas bring in the most sales, about 46 of every 100.
-- They earn less per gram than Small (0.046 against 0.056).
+- They sell for less per gram than Small (0.046 against 0.056).
 - Ingredients take about 29% of Large sales, against 23% for Small.
 
 **Menu**
